@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: princeij/frontend
+    ports:
+      - 5001:5001
+  backend:
+    image: princeij/backend
+    ports:
+      - 8080:8080
