@@ -9,6 +9,12 @@ services:
       - 8080:8080
     environment:
       REDIS_HOST: redis
+      POSTGRES_HOST: db_postgres
     restart: unless-stopped
   redis:
     image: redis
+  db_postgres:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: postgres
