@@ -1,0 +1,14 @@
+services:
+  card-validator:
+    build: .
+    environment:
+      - PORT=3001
+    command: npm run dev
+    ports:
+      - 3001:3001
+    volumes:
+      - ./:/usr/src/app
+      - node_modules:/usr/src/app/node_modules
+    container_name: card-validator
+volumes:
+  node_modules:
