@@ -4,13 +4,13 @@ services:
   backend:
     image: princeij/backend
     environment:
-      REQUEST_ORIGIN: http://nginx:8000/
+      REQUEST_ORIGIN: http://localhost:8000
       REDIS_HOST: redis
-      POSTGRES_HOST: db_postgres
+      POSTGRES_HOST: db
     restart: unless-stopped
   redis:
     image: redis
-  db_postgres:
+  db:
     image: postgres:18
     restart: unless-stopped
     environment:
